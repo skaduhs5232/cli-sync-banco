@@ -17,7 +17,9 @@ const program = new Command();
 program
   .name('banco-sync-cli')
   .description('Ferramenta CLI para sincronizar arquivos SQL com a estrutura do banco usando a API do Gemini')
-  .version('1.0.0');
+  .version('1.0.0', '-V, --version', 'Exibe a versão atual')
+  .helpOption('-h, --help', 'Exibe a ajuda do comando')
+  .addHelpCommand('help [comando]', 'Exibe a ajuda do comando');
 
 // Login Command
 program

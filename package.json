@@ -1,7 +1,7 @@
 {
   "name": "banco-sync-cli",
   "version": "1.0.0",
-  "description": "CLI tool to sync SQL files with database schemas using Gemini API",
+  "description": "Ferramenta CLI para sincronizar arquivos SQL com a estrutura do banco usando a API do Gemini",
   "type": "module",
   "main": "bin/index.js",
   "bin": {
